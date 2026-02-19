@@ -1,0 +1,63 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.container {
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    padding: 30px;
+    border-radius: 15px;
+    width: 400px;
+    text-align: center;
+}
+
+.search-box {
+    margin: 15px 0;
+}
+
+.search-box input {
+    padding: 10px;
+    width: 65%;
+    border-radius: 8px;
+    border: none;
+}
+
+.search-box button {
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: none;
+    background: #ff7eb3;
+    color: white;
+    cursor: pointer;
+}
+
+.profile-card {
+    margin-top: 20px;
+    background: white;
+    color: black;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.profile-card img {
+    width: 100px;
+    border-radius: 50%;
+}
+
+.profile-card a {
+    text-decoration: none;
+    color: blue;
+    font-weight: bold;
+}
